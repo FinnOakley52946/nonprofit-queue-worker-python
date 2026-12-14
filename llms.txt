@@ -1,0 +1,19 @@
+# nonprofit-queue-worker-python
+
+> A typed Python worker for nonprofit receipts, volunteer reminders, and campaign reports.
+
+## What this repository proves
+
+User outcome: A small queue consumer that makes retry, DLQ, and acknowledgement order visible.
+Use case: nonprofit-queue-worker
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.queue.publish`
+
+Infrai capabilities used: queue.create, queue.publish, queue.consume, queue.ack
+Runnable entry points: see README.md
+Verification sources: `tests/test_queue_worker.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
